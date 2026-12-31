@@ -30,16 +30,11 @@ Work experience
   * Aibee US Corporation
   * Job description: numerical optimization for speeding up training of Eid classification, model distillation for speeding up inference of reid classification.
 
-Service
+Academic Service
 ======
-* **Editor** at Electronics 2025 - Now
 * **Session Chair** at International Joint Conference on Neural Networks (IJCNN) 2024
 * **Program Committee** at NeurIPS, ICML, ICLR, CVPR, ICCV, etc.
 
 
-Teaching
-======
-* Instructor of Mathematical Principles of Machine Learning at Fudan University
-* Teaching Assistant of 559 Digital Image Processing at Oregon State University
 
 
