@@ -14,7 +14,10 @@ redirect_from:
 
 Work experience
 ======
-* Aug 2022 - Now: Assistant Professor
+* Oct 2026 - Now: Director of AI Institute
+  * C-Life
+  * Job description: Develop new RSI algorithms and applications.
+* Aug 2022 - Oct 2026: Assistant Professor
   * Fudan University
   * Job description: Develop new machine learning theories and algorithms.
 * Feb 2021 - Mar 2022: Machine Learning Visiting Researcher
