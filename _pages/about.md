@@ -9,14 +9,15 @@ redirect_from:
 ---
 
 
-* I am a tenure-track assistant professor at [IICS lab](https://iics.fudan.edu.cn/) at [Fudan University](https://www.fudan.edu.cn/). 
-* My research interests lie in the general area of machine learning, particularly in deep learning, generative AI, computer vision, and optimization.
+* I am the Director of AI Institute at [C-Life](https://www.clife.cn/). 
+* My research interests lie in the general area of Artificial Intelligence, particularly in LLM, RSI, generative AI, computer vision, and optimization.
 * I received my Ph.D. Degree in the Electrical Engineering and Computer Science Department at [Oregon State University](https://oregonstate.edu/), advised by Prof.[Sinisa Todorovic](http://web.engr.oregonstate.edu/~sinisa/). 
 * I received my Bachelor’s Degree in mathematics at [Fudan University](https://www.fudan.edu.cn/).
 
 
 
 # Recent News
+* Nov 2, 2026. I joined AI Institute at C-Life as the Director.
 * Aug 8, 2022. I joined IICS lab at Fudan University as a tenure-track assistant professor.
 
 # Selected Publications
